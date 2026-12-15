@@ -237,7 +237,6 @@ def step_page(n, section, steps, idx, lead, does, why, know, extra_title, extra_
   <div class="wk"><div class="w"><div class="qq"><span class="bq">Q</span>왜 하나요?</div><div class="aa"><span class="ba">A</span><p>{why}</p></div></div><div class="k2"><div class="qq"><span class="bq">Q</span>무엇을 알 수 있나요?</div><div class="aa"><span class="ba">A</span><p>{know}</p></div></div></div>
   <div class="lab">{extra_title}</div>
   {extra_html}
-  {nxt}
   {FOOT.format(n=n)}
 </section>"""
 
