@@ -276,20 +276,20 @@ pages.append(f"""
     <p>클리닉은 질문만 하는 시간이 아닙니다. <b>수업에서 함께 푼 교재 예제(EX)를<br>혼자 다시 풀어 보고, 막힌 곳을 찾아 다음 수업으로 연결하는 시간</b>입니다.</p>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n qb">Q</span><h2>왜 클리닉을 하나요?</h2></div>
+    <div class="sh"><span class="n">1</span><h2>왜 클리닉을 하나요?</h2></div>
     <div class="why3">
       <div class="wc"><div class="q">“</div><div class="h">수업 시간에 이해한 것과<br>다음에 혼자 푸는 것은<br>다를 수 있습니다.</div></div>
       <div class="wc"><div class="q">“</div><div class="h">설명을 듣고 고치는 것과<br>처음부터 혼자 푸는 것은<br>다릅니다.</div></div>
       <div class="wc"><div class="q">“</div><div class="h">틀린 문제는 매번 달라도<br>실수의 원인은<br>반복될 수 있습니다.</div></div>
     </div>
-    <div class="so"><div class="l"><span class="ab">A</span>그래서</div><div class="t">매 수업 내용을 교재 없이 혼자 풀어 보고, 처음 결과를 남기고,<br>막힌 원인을 다음 수업과 다음 테스트로 이어 갑니다.</div></div>
+    <div class="so"><div class="l">그래서</div><div class="t">매 수업 내용을 교재 없이 혼자 풀어 보고, 처음 결과를 남기고,<br>막힌 원인을 다음 수업과 다음 테스트로 이어 갑니다.</div></div>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n">1</span><h2>클리닉 한 회는 6단계입니다</h2></div>
+    <div class="sh"><span class="n">2</span><h2>클리닉 한 회는 6단계입니다</h2></div>
     <div class="flow" style="grid-template-columns:repeat(6,1fr)">{flow_reg}</div>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n">2</span><h2>학년별 클리닉</h2><span class="r">월 · 수 · 금</span></div>
+    <div class="sh"><span class="n">3</span><h2>학년별 클리닉</h2><span class="r">월 · 수 · 금</span></div>
     <div class="grades">
       <div class="g c1"><div class="hd"><span class="nm">예비고1</span><span class="tm">10:00 – 13:00</span></div>
         <span class="when">수업 전 클리닉</span><div class="what">지난 수업 + 앞 단원 확인</div>
@@ -421,7 +421,7 @@ pages.append(f"""
     <p>시험 기간에는 <b>수업과 클리닉의 목적이 달라집니다.</b> 쉬운 문제에서 어려운 문제로<br>바뀌는 것이 아니라, 확인하는 질문 자체가 바뀝니다.</p>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n qb">Q</span><h2>무엇이 달라지나요?</h2></div>
+    <div class="sh"><span class="n">1</span><h2>무엇이 달라지나요?</h2></div>
     <div class="shift">
       <div class="bx n"><div class="l">평소</div><div class="t">배운 개념을<br>다음 시간에도 혼자 풀 수 있는가</div></div>
       <div class="ar">›</div>
@@ -429,7 +429,7 @@ pages.append(f"""
     </div>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n">1</span><h2>시험 대비는 5단계입니다</h2></div>
+    <div class="sh"><span class="n">2</span><h2>시험 대비는 5단계입니다</h2></div>
     <div class="flow" style="grid-template-columns:repeat(5,1fr)">{flow_ex}</div>
     <div class="groups" style="grid-template-columns:3fr 2fr">
       <div style="background:var(--soft);color:var(--navy)">정규 수업에서 (1~3단계)</div>
