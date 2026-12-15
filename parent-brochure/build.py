@@ -256,7 +256,7 @@ pages = []
 
 # ---------------- 평소 수업 : 개요 ----------------
 flow_reg = "".join(
-    f'<div class="step {c}"><div class="c">{i}</div><div class="h">{nm}</div><div class="d">{d}</div><div class="pg">{i+1}쪽</div></div>'
+    f'<div class="step {c}"><div class="c">{i}</div><div class="h">{nm}</div></div>'
     for i, ((nm, c), d) in enumerate(zip(REG, [
         "함께 푼 예제<br>짧게 돌아보기", "교재 덮고<br>핵심 5문항", "O·△·X·S<br>표시",
         "틀린 문제<br>직접 수정", "준비된<br>순서대로", "다음 테스트에서<br>다시 확인"]), 1))
@@ -278,7 +278,7 @@ pages.append(f"""
     <div class="so"><div class="l">그래서</div><div class="t">매 수업 내용을 교재 없이 혼자 풀어 보고, 처음 결과를 남기고,<br>막힌 원인을 다음 수업과 다음 테스트로 이어 갑니다.</div></div>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n">2</span><h2>클리닉 한 회는 6단계입니다</h2><span class="r">단계별 설명은 다음 쪽부터</span></div>
+    <div class="sh"><span class="n">2</span><h2>클리닉 한 회는 6단계입니다</h2></div>
     <div class="flow" style="grid-template-columns:repeat(6,1fr)">{flow_reg}</div>
   </div>
   <div class="sec">
@@ -349,7 +349,7 @@ pages.append(step_page(4, S, REG, 3,
       <div class="cd c7"><div class="sym">X</div><div class="h">보완 필요</div><div class="d">시작하지 못했거나<br>개념을 잘못 적용함</div></div>
       <div class="cd c5"><div class="sym">S</div><div class="h">실수</div><div class="d">부호·숫자 옮기기,<br>구할 값 잘못 읽음</div></div>
     </div>
-    <div class="small">※ S는 O·△·X에 덧붙이는 표시입니다. 예) 풀이는 맞고 마지막 부호만 틀리면 O+S</div>"""))
+    <div class="small">※ S는 O·△·X에 덧붙이는 표시입니다. 예) 풀이는 맞는데 계산하다 부호를 틀리면 O+S</div>"""))
 
 # 4 다시 풀기
 pages.append(step_page(5, S, REG, 4,
@@ -393,7 +393,7 @@ pages.append(step_page(7, S, REG, 6,
     """<div class="casehead"><div>학생 가 <span>· 지난 수업 ‘합성함수’ EX 테스트</span></div><em>설명용 가상 사례</em></div>
     <table class="case">
       <tr><th>문항</th><th>처음 표시</th><th>상황</th><th>다음에 할 일</th></tr>
-      <tr><td class="q">2</td><td class="mk"><span class="O">O</span><span class="S">S</span></td><td>식은 맞지만 마지막 음수 계산 실수</td><td>부호가 바뀐 줄을 찾아 다시 계산</td></tr>
+      <tr><td class="q">2</td><td class="mk"><span class="O">O</span><span class="S">S</span></td><td>식은 맞게 세웠는데, 계산하다 부호를 틀림</td><td>부호가 틀린 줄을 찾아 다시 계산</td></tr>
       <tr><td class="q">3</td><td class="mk"><span class="T">△</span></td><td>어느 함수를 먼저 쓰는지 예제를 보고 떠올림</td><td>교재를 덮고 순서를 혼자 판단하는지 확인</td></tr>
       <tr><td class="q">4</td><td class="mk"><span class="X">X</span></td><td>역함수 조건을 식으로 옮기지 못함</td><td>개념을 다시 설명하고 새 문제로 확인</td></tr>
     </table>
@@ -401,7 +401,7 @@ pages.append(step_page(7, S, REG, 6,
 
 # ---------------- 시험 기간 : 개요 ----------------
 flow_ex = "".join(
-    f'<div class="step {c}"><div class="c">{i}</div><div class="h">{nm}</div><div class="d">{d}</div><div class="pg">{i+8}쪽</div></div>'
+    f'<div class="step {c}"><div class="c">{i}</div><div class="h">{nm}</div></div>'
     for i, ((nm, c), d) in enumerate(zip(EXM, [
         "교과서·학교 프린트<br>·부교재", "숫자·조건·질문이<br>달라진 문제", "순서를 섞어<br>방법 스스로 고르기",
         "처음 보는 전 범위<br>학교 시험 시간대로", "틀린 이유에 맞춰<br>다시 연습"]), 1))
@@ -422,7 +422,7 @@ pages.append(f"""
     </div>
   </div>
   <div class="sec">
-    <div class="sh"><span class="n">2</span><h2>시험 대비는 5단계입니다</h2><span class="r">단계별 설명은 다음 쪽부터</span></div>
+    <div class="sh"><span class="n">2</span><h2>시험 대비는 5단계입니다</h2></div>
     <div class="flow" style="grid-template-columns:repeat(5,1fr)">{flow_ex}</div>
     <div class="groups" style="grid-template-columns:3fr 2fr">
       <div style="background:var(--soft);color:var(--navy)">정규 수업에서 (1~3단계)</div>
